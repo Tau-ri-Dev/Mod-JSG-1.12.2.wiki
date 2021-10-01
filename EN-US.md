@@ -76,7 +76,7 @@
 ### Soon ...
 ***
 ***
-# Integration (Supported modes)
+# Integration (Supported mods)
 - Open Computers
 - Thermal Expansions (Recommended)
 - Immersive Engineering
