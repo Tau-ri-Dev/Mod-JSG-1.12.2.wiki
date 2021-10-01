@@ -59,12 +59,12 @@
 - Seznam a informace o všech itemech
 ***
 ## Krystaly
-### Něco v něčem
-### Něco
+### Soon...
+### Soon...
 ***
 ## Kapaliny
-### Něco
-### Něco 2
+### Soon...
+### Soon...
 ***
 ***
 # Integrace (Podporované mody)
