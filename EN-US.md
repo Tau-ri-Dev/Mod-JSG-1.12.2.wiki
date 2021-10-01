@@ -9,7 +9,7 @@
 # Stargate
 - The Stargate is a device that creates an artificial wormhole between two gates. After entering the gate, you are moved (teleported) to the position of the second gate.
 - Traveling works only in one direction, because nothing can pass through the wormhole, except in the radio / electromagnetic / gravitational field, in both directions.
-- For more info ** [HERE] (https://cs.wikipedia.org/wiki/Hv%C4%9Bzdn%C3%A1_br%C3%A1na_ (za% C5% 99% C3% ADzen% C3% AD) ) **
+- For more info **[HERE](https://en.wikipedia.org/wiki/Stargate_(device))**
 
 ***
 ## Gate construction
