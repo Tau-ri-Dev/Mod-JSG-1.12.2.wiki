@@ -23,6 +23,7 @@
 - **Bránou lze cestovat pouze do Netheru**
 - Nabíjí se pomocí přivedeného kabelu, kterým protékají RF jednotky
 - **Aktivuje se redstone signálem (např. páčkou)**
+- **Brána má maximálně dvě použití!!!**
 ### Universe:
 - Brána většího průměru
 - Dosah brány je velmi malý (lze nastavit v aunis.cfg (dále jen configu))
