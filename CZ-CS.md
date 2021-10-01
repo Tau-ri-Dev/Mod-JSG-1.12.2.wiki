@@ -12,31 +12,31 @@
 - Pro více info **[ZDE](https://cs.wikipedia.org/wiki/Hv%C4%9Bzdn%C3%A1_br%C3%A1na_(za%C5%99%C3%ADzen%C3%AD))**
 
 ***
-## Konstrukce brány: 
+## Konstrukce brány
 - Po položení base blocku se Vám zobrazí "hologram" struktury brany (umístění blocků) 
 - Pokud budete klikat jednotlivými bloky brány (member blocky) na base block, brána se Vám postaví sama (pokud máte dostatek těch to member blocků)
 
 ***
-## Typy bran:
+## Typy bran
 - Mod obsahuje 4 typy bran:
-### Orlin´s:
+### Orlin´s
 - Malá brána o průměru dvou blocků
 - **Bránou lze cestovat pouze do Netheru**
 - Nabíjí se pomocí přivedeného kabelu, kterým protékají RF jednotky
 - **Aktivuje se redstone signálem (např. páčkou)**
 - Adresa této brány je statická, to znamená, že se nemění → adresa je adresa země ze seriálu![Tvůj prohlížeč nepodporuje tento typ obrázku :(](https://rdanderson.com/stargate/glyphs/addresses/earth.png)
 - **Brána má maximálně dvě použití!!! (tam a zpět)**
-### Universe:
+### Universe
 - Brána většího průměru
 - Dosah brány je velmi malý (lze nastavit v aunis.cfg (dále jen configu))
 - Vytáčet lze pouze s počítačem z modu Open Computers (viz. **[Integrace](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#integrace-podporovan%C3%A9-mody))**, anebo **[Universe Dialerem](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#universe-dialer)**
 - Nelze vložit **[Capacitor](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor)** (lze upravit v configu) ani **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#iris-upgrade)**
-### MilkyWay:
+### MilkyWay
 - Velikost brány lze nastavit v configu
 - **Dosah mnohem větší (neomezený)**
 - Zadávat adresu lze pomocí **[MilkyWay DHD](https://https://github.com/MrJake222/AUNIS/wiki/#milkyway-dhd)** anebo počítače
 - Lze vložit až 3 **[Capacitory](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor)** a lze vložit **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#iris-upgrade)**
-### Pegasus:
+### Pegasus
 - Velikost brány lze nastavit v configu
 - **Dosah též neomezený**
 - Zadávat adresu lze pomocí **[Pegasus DHD](https://https://github.com/MrJake222/AUNIS/wiki/#pegasus-dhd)** anebo počítače
@@ -47,9 +47,31 @@
 # Transportní kruhy
 - 
 ***
+## Konstrukce kruhů
+- 
 ***
 ***
-# Integrace: (Podporované mody)
+# Craftingy
+- 
+***
+***
+# Itemy
+***
+## Krystaly
+### Něco v něčem
+***
+### Něco
+***
+## Kapaliny
+### Něco
+***
+### Něco 2
+***
+***
+
+***
+***
+# Integrace (Podporované mody)
 - Open Computers
 - Thermal Expansions (Doporučeno)
 - Immersive Engineering
