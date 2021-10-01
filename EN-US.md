@@ -24,7 +24,7 @@
 - **It is only possible to travel to the Netherlands through the gate**
 - It is charged using the supplied cable through which the RF units flow
 - **Activated by a redstone signal (eg lever)**
-- The address of this gateway is static, which means that it does not change → the address is the country address from the series! [Your browser does not support this image type: (](https://rdanderson.com/stargate/glyphs/addresses/earth.png)
+- The address of this gateway is static, which means that it does not change → the address is the country address from the series! [Your browser does not support this image type :(](https://rdanderson.com/stargate/glyphs/addresses/earth.png)
 - **The gateway has a maximum of two uses !!! (there and back)**
 ### Universe
 - Larger diameter gate
