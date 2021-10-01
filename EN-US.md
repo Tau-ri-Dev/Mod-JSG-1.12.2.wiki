@@ -29,7 +29,7 @@
 ### Universe
 - Larger diameter gate
 - The range of the gate is very small (can be set in aunis.cfg (hereinafter only config))
-- You can only dial with a computer from Open Computers mode (see **[Integration](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#integration-supported-mods)** , or **[Universe Dialer](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#universe-dialer)**
+- You can only dial with a computer from Open Computers mode (see **[Integration](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#integration-supported-mods)**) , or **[Universe Dialer](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#universe-dialer)**
 - Cannot insert **[Capacitors](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#capacitor)** (can be edited in config) or **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#iris-upgrade)**
 ### MilkyWay
 - The gate size can be set in the config
