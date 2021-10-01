@@ -14,7 +14,7 @@
 ***
 ## Gate construction
 - After placing the base block, you will see the "hologram" of the gate structure (location of the blocks)
-- If you click on individual base blocks of the gateway (member blocks), the gateway will build itself (if you have enough of those member blocks)
+- If you click on individual base blocks of the gate (member blocks), the gate will build itself (if you have enough of those member blocks)
 
 ***
 ## Gate types
@@ -24,11 +24,11 @@
 - **It is only possible to travel to the Netherlands through the gate**
 - It is charged using the supplied cable through which the RF units flow
 - **Activated by a redstone signal (eg lever)**
-- The address of this gateway is static, which means that it does not change → the address is the country address from the series![Your browser does not support this image type :(](https://rdanderson.com/stargate/glyphs/addresses/earth.png)
-- **The gateway has a maximum of two uses !!! (there and back)**
+- The address of this gate is static, which means that it does not change → the address is the country address from the series![Your browser does not support this image type :(](https://rdanderson.com/stargate/glyphs/addresses/earth.png)
+- **The gate has a maximum of two uses !!! (there and back)**
 ### Universe
 - Larger diameter gate
-- The range of the gateway is very small (can be set in aunis.cfg (hereinafter only config))
+- The range of the gate is very small (can be set in aunis.cfg (hereinafter only config))
 - You can only dial with a computer from Open Computers mode (see **[Integration](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#integrace-suported-mods))** , or **[Universe Dialer] (https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#universe-dialer)**
 - Cannot insert **[Capacitors] (https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#capacitor)** (can be edited in config) or **[Iris upgrade] (https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#iris-upgrade)**
 ### MilkyWay
