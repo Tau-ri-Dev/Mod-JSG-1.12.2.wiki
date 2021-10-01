@@ -33,11 +33,11 @@
 ### MilkyWay:
 - Velikost brány lze nastavit v configu
 - **Dosah mnohem větší (neomezený)**
-- Zadávat adresu lze pomocí **[MilkyWay DHD](https://https://github.com/MrJake222/AUNIS/wiki/#dhd)** anebo počítače
+- Zadávat adresu lze pomocí **[MilkyWay DHD](https://https://github.com/MrJake222/AUNIS/wiki/#milkyway-dhd)** anebo počítače
 ### Pegasus:
 - Velikost brány lze nastavit v configu
 - **Dosah též neomezený**
-- Zadávat adresu lze pomocí **[MilkyWay DHD](https://https://github.com/MrJake222/AUNIS/wiki/#dhd)** anebo počítače
+- Zadávat adresu lze pomocí **[Pegasus DHD](https://https://github.com/MrJake222/AUNIS/wiki/#pegasus-dhd)** anebo počítače
 - Zadávání přes počítač je rychlejší, než u MilkyWay brány
 ***
 # Integrace: (Podporované mody)
