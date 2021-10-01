@@ -14,3 +14,6 @@
 > - Po položení base blocku se Vám zobrazí "hologram" struktury brany (umístění blocků)
 > - Pokud budete klikat jednotlivými bloky brány (member blocky) na base block, brána se Vám postaví sama (pokud máte dostatek těch to member blocků)
 
+***
+
+
