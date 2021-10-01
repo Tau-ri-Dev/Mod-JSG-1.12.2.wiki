@@ -52,7 +52,7 @@
 ***
 ***
 # Craftingy
-- 
+- Osobně si myslím, že většina lidí je natolik vyspělá, že používá **[JEI (Just Enough Items)](https://www.curseforge.com/minecraft/mc-mods/jei)**
 ***
 ***
 # Itemy
@@ -67,10 +67,8 @@
 ### Něco 2
 ***
 ***
-
-***
-***
 # Integrace (Podporované mody)
 - Open Computers
 - Thermal Expansions (Doporučeno)
 - Immersive Engineering
+***
