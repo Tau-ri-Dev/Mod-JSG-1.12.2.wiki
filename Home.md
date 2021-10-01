@@ -1,1 +1,4 @@
-Welcome to the Aunis1 wiki!
+# CZ/CS version:
+-
+# EN/US version:
+-
