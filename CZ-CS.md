@@ -59,12 +59,10 @@
 ***
 ## Krystaly
 ### Něco v něčem
-***
 ### Něco
 ***
 ## Kapaliny
 ### Něco
-***
 ### Něco 2
 ***
 ***
