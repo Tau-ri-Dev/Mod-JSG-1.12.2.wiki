@@ -29,10 +29,13 @@
 - Vytáčet lze pouze s počítačem z modu Open Computers (viz. **[Integrace](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#integrace-podporovan%C3%A9-mody))**, anebo **[Universe Dialerem](https://github.com/MrJake222/AUNIS/wiki/Universe-Dialer)**
 - 
 ### MilkyWay:
+- Velikost brány lze nastavit v configu
+- Dosah mnohem větší (neomezený)
+- Zadávat adresu lze pomocí **[DHD](https://https://github.com/MrJake222/AUNIS/wiki/DHD)**
 ### Pegasus:
 
 ***
 # Integrace: (Podporované mody)
 - Open Computers
 - Thermal Expansions (Doporučeno)
-- Immersive Enginering
+- Immersive Engineering
