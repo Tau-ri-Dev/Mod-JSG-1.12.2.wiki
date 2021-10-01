@@ -56,6 +56,7 @@
 ***
 ***
 # Itemy
+- Seznam a informace o všech itemech
 ***
 ## Krystaly
 ### Něco v něčem
