@@ -1,6 +1,6 @@
 ***
->>> # Unofficial Aunis mod
+# Unofficial Aunis mod
 ***
-## Created by MineDragonCZ, Matousss, Sentialx and main thing by MrJake
-## Models and Textures by Harald de Luca
+Created by MineDragonCZ, Matousss, Sentialx and main thing by MrJake<br/>
+Models and Textures by Harald de Luca
 ***
