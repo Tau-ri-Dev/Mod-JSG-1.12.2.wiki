@@ -3,3 +3,9 @@
 ## Co je Aunis?
 - Aunis se mod, inspirován seriálem Hvězdná Brána. Přidává do minecraftu transportní zařízení jako Hvězdné brány a transportní kruhy. 
 - A název? Aunis je vlastně zkratka z "All you(u) need is stargate" → "Vše co potřebuješ je hvězdná brána"
+
+# Hvězdná brána
+
+- Hvězdná brána je zařízení, které vytváří umělou červí díru mezi dvěma branami. Po vstupu do brány jste přemístěn (teleportován) na pozici druhé brány.
+- Cestování funguje pouze jednosměrně, protože červí dírou nedokáže procházet nic, kromě radiového/elektromagnetického/gravitačního pole, oběma směry.
+- Pro více info [ZDE](https://cs.wikipedia.org/wiki/Hv%C4%9Bzdn%C3%A1_br%C3%A1na_(za%C5%99%C3%ADzen%C3%AD))
