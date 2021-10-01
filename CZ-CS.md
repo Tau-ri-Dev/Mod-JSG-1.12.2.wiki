@@ -26,14 +26,17 @@
 ### Universe:
 - Brána většího průměru
 - Dosah brány je velmi malý (lze nastavit v aunis.cfg (dále jen configu))
-- Vytáčet lze pouze s počítačem z modu Open Computers (viz. **[Integrace](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#integrace-podporovan%C3%A9-mody))**, anebo **[Universe Dialerem](https://github.com/MrJake222/AUNIS/wiki/Universe-Dialer)**
-- 
+- Vytáčet lze pouze s počítačem z modu Open Computers (viz. **[Integrace](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#integrace-podporovan%C3%A9-mody))**, anebo **[Universe Dialerem](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#universe-dialer)**
+- Nelze vložit **[Capacitor](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor)** (lze upravit v configu) ani **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#iris-upgrade)**
 ### MilkyWay:
 - Velikost brány lze nastavit v configu
-- Dosah mnohem větší (neomezený)
-- Zadávat adresu lze pomocí **[DHD](https://https://github.com/MrJake222/AUNIS/wiki/DHD)**
+- **Dosah mnohem větší (neomezený)**
+- Zadávat adresu lze pomocí **[MilkyWay DHD](https://https://github.com/MrJake222/AUNIS/wiki/#dhd)** anebo počítače
 ### Pegasus:
-
+- Velikost brány lze nastavit v configu
+- **Dosah též neomezený**
+- Zadávat adresu lze pomocí **[MilkyWay DHD](https://https://github.com/MrJake222/AUNIS/wiki/#dhd)** anebo počítače
+- Zadávání přes počítač je rychlejší, než u MilkyWay brány
 ***
 # Integrace: (Podporované mody)
 - Open Computers
