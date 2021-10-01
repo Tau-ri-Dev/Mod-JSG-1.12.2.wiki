@@ -23,7 +23,7 @@
 - **Bránou lze cestovat pouze do Netheru**
 - Nabíjí se pomocí přivedeného kabelu, kterým protékají RF jednotky
 - **Aktivuje se redstone signálem (např. páčkou)**
-- Adresa této brány je statická, to znamená, že se nemění -> adresa je adresa země ze seriálu![Tvůj prohlížeč nepodporuje tento typ obrázku :(](https://ih1.redbubble.net/image.154215509.0710/flat,800x800,075,t.u2.jpg)
+- Adresa této brány je statická, to znamená, že se nemění -> adresa je adresa země ze seriálu![Tvůj prohlížeč nepodporuje tento typ obrázku :(](https://rdanderson.com/stargate/glyphs/addresses/earth.png)
 - **Brána má maximálně dvě použití!!! (tam a zpět)**
 ### Universe:
 - Brána většího průměru
