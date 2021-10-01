@@ -5,18 +5,19 @@
 - A název? Aunis je vlastně zkratka z "All you(u) need is stargate" → "Vše co potřebuješ je hvězdná brána"
 
 ***
+***
 # Hvězdná brána
 - Hvězdná brána je zařízení, které vytváří umělou červí díru mezi dvěma branami. Po vstupu do brány jste přemístěn (teleportován) na pozici druhé brány.
 - Cestování funguje pouze jednosměrně, protože červí dírou nedokáže procházet nic, kromě radiového/elektromagnetického/gravitačního pole, oběma směry.
 - Pro více info **[ZDE](https://cs.wikipedia.org/wiki/Hv%C4%9Bzdn%C3%A1_br%C3%A1na_(za%C5%99%C3%ADzen%C3%AD))**
 
 ***
-# Konstrukce brány: 
+## Konstrukce brány: 
 - Po položení base blocku se Vám zobrazí "hologram" struktury brany (umístění blocků) 
 - Pokud budete klikat jednotlivými bloky brány (member blocky) na base block, brána se Vám postaví sama (pokud máte dostatek těch to member blocků)
 
 ***
-# Typy bran:
+## Typy bran:
 - Mod obsahuje 4 typy bran:
 ### Orlin´s:
 - Malá brána o průměru dvou blocků
@@ -39,6 +40,7 @@
 - **Dosah též neomezený**
 - Zadávat adresu lze pomocí **[Pegasus DHD](https://https://github.com/MrJake222/AUNIS/wiki/#pegasus-dhd)** anebo počítače
 - Zadávání přes počítač je rychlejší, než u MilkyWay brány
+***
 ***
 # Integrace: (Podporované mody)
 - Open Computers
