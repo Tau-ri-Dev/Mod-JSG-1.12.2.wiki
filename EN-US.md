@@ -2,7 +2,7 @@
 ***
 # What is Aunis?
 - Aunis is a mod on **version 1.12.2**, inspired by the Stargate series. Adds transport devices such as Stargates and transport rings to Minecraft.
-- And the name? Aunis is actually an abbreviation of "All you (u) need is stargate" → "All you need is a stargate"
+- And the name? Aunis is actually an abbreviation of "All you(u) need is stargate"
 
 ***
 ***
@@ -21,47 +21,47 @@
 - Mod contains 4 types of gates:
 ### Orlin´s
 - A small gate with a diameter of two blocks
-- ** It is only possible to travel to the Netherlands through the gate **
+- **It is only possible to travel to the Netherlands through the gate**
 - It is charged using the supplied cable through which the RF units flow
-- ** Activated by a redstone signal (eg lever) **
-- The address of this gateway is static, which means that it does not change → the address is the country address from the series! [Your browser does not support this image type: (] (https://rdanderson.com/stargate/glyphs/addresses/earth.png)
-- ** The gateway has a maximum of two uses !!! (there and back)**
+- **Activated by a redstone signal (eg lever)**
+- The address of this gateway is static, which means that it does not change → the address is the country address from the series! [Your browser does not support this image type: (](https://rdanderson.com/stargate/glyphs/addresses/earth.png)
+- **The gateway has a maximum of two uses !!! (there and back)**
 ### Universe
 - Larger diameter gate
 - The range of the gateway is very small (can be set in aunis.cfg (hereinafter only config))
-- You can only dial with a computer from Open Computers mode (see ** [Integration] (https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#integrace-podporovan%C3%A9-mody)) ** , nebo ** [Universe Dialerem] (https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#universe-dialer) **
-- Cannot insert ** [Capacitor] (https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor) ** (can be edited in config) or ** [Iris upgrade] (https: // github .com / MineDragonCZ / Aunis1 / wiki / CZ-CS # iris-upgrade) **
+- You can only dial with a computer from Open Computers mode (see **[Integration](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#integrace-suported-mods))** , or **[Universe Dialer] (https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#universe-dialer)**
+- Cannot insert **[Capacitors] (https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#capacitor)** (can be edited in config) or **[Iris upgrade] (https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#iris-upgrade)**
 ### MilkyWay
 - The gate size can be set in the config
-- ** Much greater range (unlimited) **
-- You can enter the address using ** [MilkyWay DHD] (https: // https: //github.com/MrJake222/AUNIS/wiki/#milkyway-dhd) ** or a computer
-- Up to 3 ** [Capacitory] can be inserted (https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor) ** and ** [Iris upgrade] can be inserted (https://github.com / MineDragonCZ / Aunis1 / wiki / CZ-CS # iris-upgrade) **
+- **Much greater range (unlimited)**
+- You can dial the gate using **[MilkyWay DHD](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#milkyway-dhd)** or a computer
+- Up to 3 **[Capacitors](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor)** and **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#iris-upgrade)**
 ### Pegasus
 - The gate size can be set in the config
-- ** Scope also unlimited **
-- You can enter the address using ** [Pegasus DHD] (https: // https: //github.com/MrJake222/AUNIS/wiki/#pegasus-dhd) ** or a computer
-- Up to 3 ** [Capacitory] can be inserted (https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor) ** and ** [Iris upgrade] can be inserted (https://github.com / MineDragonCZ / Aunis1 / wiki / CZ-CS # iris-upgrade) **
-- Computer input is faster than with the MilkyWay gateway
+- **Range is also unlimited**
+- You can dial the gate using **[MilkyWay DHD](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#milkyway-dhd)** or a computer
+- Up to 3 **[Capacitors](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor)** and **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#iris-upgrade)**
+- Computer dialing is faster than with the MilkyWay gate
 ***
 ***
-# Transport rings
+# Transport Rings
 - Transport Rings (TR)
 - Something like an "elevator"
 - Transfers objects (entities) along the vertical axis -> have a range of 255 in height, but + -25 in width
-- ** Fast transport **
+- **Fast transport**
 - The address consists of one "symbol"
-- ** Can be traveled in both directions **
+- **You can travel in both directions**
 ***
-## Circles construction
+## Transport Rings Construction
 - Place the TR block (preferably one block under the ground) and right-click on it
 - Set the address and name (address must be between 1-6 and any name)
-- We'll save
+- Save it
 - Place the TR controller on the wall near the TR block and select the address
 - The address on the TR controller is calculated from left to right from top to bottom
 ***
 ***
 # Craftings
-- Personally, I think most people are so advanced that they use ** [JEI (Just Enough Items)] (https://www.curseforge.com/minecraft/mc-mods/jei) **
+- Personally, I think most people are so clever that they use **[JEI (Just Enough Items)](https://www.curseforge.com/minecraft/mc-mods/jei)**
 ***
 ***
 # Items
