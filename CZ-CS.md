@@ -35,12 +35,12 @@
 - Velikost brány lze nastavit v configu
 - **Dosah mnohem větší (neomezený)**
 - Zadávat adresu lze pomocí **[MilkyWay DHD](https://https://github.com/MrJake222/AUNIS/wiki/#milkyway-dhd)** anebo počítače
-- Lze vložit až 3 **[Capacitory](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor)** (lze upravit v configu) a lze vložit **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#iris-upgrade)**
+- Lze vložit až 3 **[Capacitory](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor)** a lze vložit **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#iris-upgrade)**
 ### Pegasus:
 - Velikost brány lze nastavit v configu
 - **Dosah též neomezený**
 - Zadávat adresu lze pomocí **[Pegasus DHD](https://https://github.com/MrJake222/AUNIS/wiki/#pegasus-dhd)** anebo počítače
-- Lze vložit až 3 **[Capacitory](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor)** (lze upravit v configu) a lze vložit **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#iris-upgrade)**
+- Lze vložit až 3 **[Capacitory](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#capacitor)** a lze vložit **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS#iris-upgrade)**
 - Zadávání přes počítač je rychlejší, než u MilkyWay brány
 ***
 ***
