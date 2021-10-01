@@ -45,10 +45,19 @@
 ***
 ***
 # Transportní kruhy
-- 
+- Transport Rings (ang.) (dále jen TR)
+- Něco jako "výtah"
+- Přenáší objekty (entity) po vertikální ose -> mají dosah 255 na výško, ale +-25 na šířku
+- **Rychlý transport**
+- Adresa se skládá z jednoho "symbolu"
+- **Lze cestovat obousměrně**
 ***
 ## Konstrukce kruhů
-- 
+- Položíme TR block (nejlépe jeden block pod zem) s klikneme na něj pravým tlačítkem myši
+- Nastavíme adresu a název (adresa musí být mezi 1-6 a název libovolný)
+- Uložíme
+- Položíme TR controller na zeď blízko TR blocku a zvolíme adresu
+- Adresa na TR controlleru se počítá zleva doprava z vrchu dolů
 ***
 ***
 # Craftingy
