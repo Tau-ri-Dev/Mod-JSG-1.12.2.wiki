@@ -5,4 +5,6 @@
 #### - [Klikni zde](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS)
 ### EN/US version:
 #### - [Click here](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US)
+### RU/RUS version:
+#### - [кликните сюда](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS)
 ***
