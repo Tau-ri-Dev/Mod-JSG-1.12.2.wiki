@@ -76,6 +76,13 @@
 ### Soon...
 ***
 ***
+# Upgrady
+***
+## Iris upgrade
+### Titanium
+### Trinium
+***
+***
 # Integrace (Podporované mody)
 - Open Computers
 - Thermal Expansions (Doporučeno)
