@@ -29,18 +29,18 @@
 ### Врата Вселенной
 - Врата с уже большим диаметром
 - Расстояние досягаемости этих врат очень мал (может быть изменён в aunis.cfg)
-- Вы можете набрать эти врата только с помощью OpenComputers (См. **[Интеграция](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#integration-supported-mods)**) , или **[Портативное устройство](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#universe-dialer)**
-- В эти врата нельзя установить **[Накопители](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#capacitor)** (это может быть изменено в конфиге) или **[Диафрагму](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#iris-upgrade)**
+- Вы можете набрать эти врата только с помощью OpenComputers (См. **[Интеграция](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#integration-supported-mods)**) , или **[Портативное устройство](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#universe-dialer)**
+- В эти врата нельзя установить **[Накопители](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#capacitor)** (это может быть изменено в конфиге) или **[Диафрагму](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#iris-upgrade)**
 ### Врата Млечного пути
 - Размер этих врат может быть изменён в конфиге
 - **Намного большее расстояние досягаемости (Неограниченное)**
-- Вы можете набрать эти врата используя **[Наборное устройство Млечного пути](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#milkyway-dhd)** или компьютер (OpenComputers)
-- Может быть установлено до 3-х **[Накопителей](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#capacitor)** и **[Диафрагма](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#iris-upgrade)**
+- Вы можете набрать эти врата используя **[Наборное устройство Млечного пути](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#milkyway-dhd)** или компьютер (OpenComputers)
+- Может быть установлено до 3-х **[Накопителей](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#capacitor)** и **[Диафрагма](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#iris-upgrade)**
 ### Врата Пегаса
 - Размер этих врат так же может быть изменён в конфиге
 - **Расстояние досягаемости тоже неограничено**
-- Вы можете набрать эти врата используя **[Наборное устройство Пегаса](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#milkyway-dhd)** или компьютер
-- Возможна установка до 3-х **[Накопителей](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#capacitor)** и **[Диафрагмы](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#iris-upgrade)**
+- Вы можете набрать эти врата используя **[Наборное устройство Пегаса](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#milkyway-dhd)** или компьютер
+- Возможна установка до 3-х **[Накопителей](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#capacitor)** и **[Диафрагмы](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS#iris-upgrade)**
 - Набор с компьютера намного быстрее чем у врат Млечного пути
 ***
 ***
