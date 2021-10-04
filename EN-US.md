@@ -1,4 +1,4 @@
-> Welcome to the official wikipedia of the unofficial version of AUNIS mode!
+> Welcome to the official wikipedia of the unofficial version of AUNIS mod!
 ***
 # What is Aunis?
 - Aunis is a mod on **version 1.12.2**, inspired by the Stargate series. Adds transport devices such as Stargates and transport rings to Minecraft.
