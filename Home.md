@@ -8,4 +8,7 @@
 ### RU/RUS version:
 - By _**ᐰ Destiny ᐰ AKA Doc#4290**_
 #### - [кликните сюда](https://github.com/MineDragonCZ/Aunis1/wiki/RU-RUS)
+### FR/FRA version:
+- By _**Harald De Luca#2599**_
+#### - [Cliquez ici](https://github.com/MineDragonCZ/Aunis1/wiki/FR-FRA)
 ***
