@@ -79,8 +79,27 @@
 # Upgrady
 ***
 ## Iris upgrade
+- Iris upgrade je item, který je možno vložit do brány (kliknutím na ni)
+- Můžete se takto jednoduše zabezpečit svou základnu
 ### Titanium
+- Durabilita je 750 nárazů
 ### Trinium
+- Durabilita je 1000 nárazů
+### Shield
+- Štít jako na atlantidě
+- Bere si 500rf/tick po aktivaci
+- Bez dubarility
+***
+## Iris mody
+- 4 iris mody
+### Permanentně zavřeno
+- Iris je permanentně zavřená, nelze ji otevřít
+### Permanentně otevřeno
+- Iris je permanentně otevřená, nelze ji zavřít
+### Automatický mód
+- Iris se zavře při aktivaci brány z venčí
+- Iris nelze ovládat pomocí počítače, lze ji však ovládat pomocí GDO
+- Iris lze otevřít "vyťukáním" správného kódu na GDO z druhé strany otevřené červí díry
 ***
 ***
 # Integrace (Podporované mody)
