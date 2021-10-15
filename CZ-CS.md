@@ -88,7 +88,7 @@
 ### Shield
 - Štít jako na atlantidě
 - Bere si 500rf/tick po aktivaci
-- Bez dubarility
+- Bez durability
 ***
 ## Iris mody
 - 4 iris mody
