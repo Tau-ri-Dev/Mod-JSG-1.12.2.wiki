@@ -95,7 +95,6 @@
 # Stargate GUI
 ***
 ## Iris mody
-- 4 iris mody
 ### Permanentně zavřeno
 - Iris je permanentně zavřená, nelze ji otevřít
 ### Permanentně otevřeno
