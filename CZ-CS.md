@@ -114,4 +114,4 @@
 - Immersive Engineering
 ***
 
-> Toto je originál wikipedia, všechny ostatní stránky (EN/US, RU/RUS atd..) jsou kopie a byly přeloženy lidmi z Aunis skupiny, proto je možné, že některé informace na ostatních stránkách nemusí být zcela pravdivé/nejnovější. Děkujeme za pochopení.
+> Toto je originál wikipedie, všechny ostatní stránky (EN/US, RU/RUS atd..) jsou kopie a byly přeloženy lidmi z Aunis skupiny, proto je možné, že některé informace na ostatních stránkách nemusí být zcela pravdivé/nejnovější. Děkujeme za pochopení.
