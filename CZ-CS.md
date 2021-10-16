@@ -64,18 +64,6 @@
 - Osobně si myslím, že většina lidí je natolik vyspělá, že používá **[JEI (Just Enough Items)](https://www.curseforge.com/minecraft/mc-mods/jei)**
 ***
 ***
-# Itemy
-- Seznam a informace o všech itemech
-***
-## Krystaly
-### Soon...
-### Soon...
-***
-## Kapaliny
-### Soon...
-### Soon...
-***
-***
 # Upgrady
 ***
 ## Iris upgrade
@@ -89,6 +77,11 @@
 - Štít jako na atlantidě
 - Bere si 500rf/tick po aktivaci
 - Bez durability
+***
+
+***
+***
+# Stargate GUI
 ***
 ## Iris mody
 - 4 iris mody
