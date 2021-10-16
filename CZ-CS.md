@@ -78,7 +78,16 @@
 - Bere si 500rf/tick po aktivaci
 - Bez durability
 ***
-
+## Glyphs upgrade
+- Každý ze 4 glyph upgradů ti přidá možnost zobrazení určitého počtu symbolů adresy a určitý typ adresy
+### Universe glyph upgrade
+- Přidá možnost zobrazení (načtení) symbolů brány v podobě universe adresy
+### MilkyWay glyph upgrade
+- Přidá možnost zobrazení (načtení) symbolů brány v podobě milkyway adresy
+### Pegasus glyph upgrade
+- Přidá možnost zobrazení (načtení) symbolů brány v podobě pegasus adresy
+### Stargate glyphs crystal
+- Přidá zobrazení úplné adresy brány (všech 9 symbolů) pro každý typ adresy
 ***
 ***
 # Stargate GUI
