@@ -86,8 +86,10 @@
 - Přidá možnost zobrazení (načtení) symbolů brány v podobě milkyway adresy
 ### Pegasus glyph upgrade
 - Přidá možnost zobrazení (načtení) symbolů brány v podobě pegasus adresy
-### Stargate glyphs crystal
+### Stargate glyph crystal
 - Přidá zobrazení úplné adresy brány (všech 9 symbolů) pro každý typ adresy
+### DHD glyph crystal
+- Přidá možnost zadat všech 9 symbolů na DHD
 ***
 ***
 # Stargate GUI
@@ -102,6 +104,9 @@
 - Iris se zavře při aktivaci brány z venčí
 - Iris nelze ovládat pomocí počítače, lze ji však ovládat pomocí GDO
 - Iris lze otevřít "vyťukáním" správného kódu na GDO z druhé strany otevřené červí díry
+### OC (open computers) mód
+- Iris je plně pod kontrolou počítače
+- Kód odeslaný pomocí GDO se vyšle do počítače místo do brány
 ***
 ***
 # Integrace (Podporované mody)
