@@ -39,7 +39,7 @@
 ### Pegasus
 - The gate size can be set in the config
 - **Range is also unlimited**
-- You can dial the gate using **[MilkyWay DHD](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#milkyway-dhd)** or a computer
+- You can dial the gate using **[Pegasus DHD](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#pegasus-dhd)** or a computer
 - Up to 3 **[Capacitors](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#capacitor)** and **[Iris upgrade](https://github.com/MineDragonCZ/Aunis1/wiki/EN-US#iris-upgrade)**
 - Computer dialing is faster than with the MilkyWay gate
 ***
