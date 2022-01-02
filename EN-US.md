@@ -83,7 +83,7 @@
 ***
 ***
 # Open Computers API
-##Stargates
+## Stargates
 - Get stargate: `component.stargate`
 - Functions:
 `toggleIris()` - toggles iris state
@@ -99,7 +99,7 @@
 `getCapacitorsInstalled()` - returns how many capacitors are installed in the gate
 `getEnergyRequiredToDial(address)` - return if connection will be establish
 ***
-##Transport Rings
+## Transport Rings
 - Get TR: `component.rings`
 - Functions:
 `isInGrid()`
