@@ -81,3 +81,34 @@
 - Thermal Expansions (Recommended)
 - Immersive Engineering
 ***
+***
+# Open Computers API
+##Stargates
+- Get stargate: `component.stargate`
+- Functions:
+`toggleIris()` - toggles iris state
+`getIrisState()` - returns iris state (opened/closed)
+`getIrisType()` - returns iris type (shield/iris/none)
+`getIrisDurability()` - returns iris durability (255/255)
+`sendMessageToIncoming("message")` - sends message to last person, who sent code for iris
+`sendIrisCode(code)` - sends iris code like GDO
+`engageSymbol("symbol name")` - engage target symbol
+`abortDialing()` - aborts dialing proccess
+`engageGate()` - tries to open the gate
+`disengageGate()` - close gate
+`getCapacitorsInstalled()` - returns how many capacitors are installed in the gate
+`getEnergyRequiredToDial(address)` - return if connection will be establish
+***
+##Transport Rings
+- Get TR: `component.rings`
+- Functions:
+`isInGrid()`
+`getAddress()`
+`getName()`
+`setAddress`()˙
+`setName("name")`
+`setAddressAndName(address, "name")`
+`getAvailableRings()`
+`getAvailableRingsAddresses()`
+`attemptTransportTo(address)`
+***
