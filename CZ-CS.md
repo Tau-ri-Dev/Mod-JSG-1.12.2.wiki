@@ -1,4 +1,4 @@
-> Vítejte na oficiální wikipedii neoficiální verze módu AUNIS!
+> Vítejte na oficiální wikipedii módu AUNIS!
 ***
 # Co je Aunis?
 - Aunis je minecraft mod na **verzi 1.12.2**, inspirován seriálem Hvězdná Brána. Přidává do minecraftu transportní zařízení jako Hvězdné brány a transportní kruhy. 
