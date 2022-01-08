@@ -1,4 +1,4 @@
-# Welcome to wikipedia of unofficial version of Aunis
+# Welcome to the official wiki of Aunis
 ***
 ## Select your language:
 ### CZ/CS version:
