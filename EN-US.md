@@ -98,7 +98,7 @@ abortDialing() #- aborts dialing proccess
 engageGate() #- tries to open the gate
 disengageGate() #- close gate
 getCapacitorsInstalled() #- returns how many capacitors are installed in the gate
-getEnergyRequiredToDial(address) #- return if connection will be establish
+getEnergyRequiredToDial(address) //- return if connection will be establish
 ```
 ***
 ## Transport Rings
