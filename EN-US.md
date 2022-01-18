@@ -86,7 +86,7 @@
 ## Stargates
 - Get stargate: `component.stargate`
 - Functions:
-- `toggleIris()` - toggles iris state
+- `lua toggleIris()` - toggles iris state
 - `getIrisState()` - returns iris state (opened/closed)
 - `getIrisType()` - returns iris type (shield/iris/none)
 - `getIrisDurability()` - returns iris durability (255/255)
