@@ -102,13 +102,15 @@
 ## Transport Rings
 - Get TR: `component.rings`
 - Functions:
-- `isInGrid()`
-- `getAddress()`
-- `getName()`
-- `setAddress`()˙
-- `setName("name")`
-- `setAddressAndName(address, "name")`
-- `getAvailableRings()`
-- `getAvailableRingsAddresses()`
-- `attemptTransportTo(address)`
+````lua
+isInGrid()
+getAddress()
+getName()
+setAddress()
+setName("name")
+setAddressAndName(address, "name")
+getAvailableRings()
+getAvailableRingsAddresses()
+attemptTransportTo(address)
+```
 ***
