@@ -102,7 +102,7 @@
 ## Transport Rings
 - Get TR: `component.rings`
 - Functions:
-````lua
+```lua
 isInGrid()
 getAddress()
 getName()
