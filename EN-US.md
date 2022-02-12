@@ -102,7 +102,7 @@ getEnergyRequiredToDial(address) - return if connection will be establish
 ```
 ***
 ## Transport Rings
-- Get TR: `component.rings`
+- Get TR: `component.transportRings`
 - Functions:
 ```lua
 isInGrid()
