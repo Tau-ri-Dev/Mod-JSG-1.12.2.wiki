@@ -1,5 +1,9 @@
 # Welcome to the official wiki of Aunis
 ***
+# Anouncement!!
+We are moving!
+[more informations](https://github.com/MineDragonCZ/Aunis1/wiki/ANOUNCEMENT)
+
 ## Select your language:
 ### CZ/CS version:
 #### - [Klikni zde](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS)
