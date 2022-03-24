@@ -3,7 +3,10 @@
 # Anouncement!!
 We are moving!
 [more informations](https://github.com/MineDragonCZ/Aunis1/wiki/ANOUNCEMENT)
-<code>
+
+
+***
+***
 ## Select your language:
 ### CZ/CS version:
 #### - [Klikni zde](https://github.com/MineDragonCZ/Aunis1/wiki/CZ-CS)
@@ -16,4 +19,3 @@ We are moving!
 - By _**Harald De Luca#2599**_
 #### - [Cliquez ici](https://github.com/MineDragonCZ/Aunis1/wiki/FR-FRA)
 ***
-</code>
