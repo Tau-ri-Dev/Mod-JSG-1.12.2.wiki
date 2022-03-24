@@ -1,4 +1,4 @@
 ## We are moving to our new website!
 - This website will include more than wiki!
 - Anyway, wikipedia on this website will be more designed, more modern and much more clear!
-### [Aunis.cz](https://aunis.cz/wiki)
+### Wiki: [Aunis.cz](https://aunis.cz/wiki)
